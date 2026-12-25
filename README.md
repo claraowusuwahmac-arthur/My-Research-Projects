@@ -11,7 +11,7 @@ How did youth unemployment vary across Ghana’s 16 regions between Q2 and Q3 20
 ## Key findings
 
 - In Q3 2025, youth unemployment was highest in Greater Accra (49.3%) and lowest in Oti (12.0%).
-- Rates rose in 15 of the 16 regions between Q2 and Q3. Central had the largest increase (7.9 percentage points), and Oti was the only region with a fall (0.5 points).
+- Rates rose in 15 of the 16 regions between Q2 and Q3. Central had the largest increase (7.9 percentage points), and Oti was the only region with a fall (0.5 points)
 - Regional unemployment and NEET rates were strongly correlated (Pearson r = 0.929, n = 16).
 - Western had the highest NEET rate (29.3%), so the two indicators do not rank regions identically.
 
