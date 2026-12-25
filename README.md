@@ -62,4 +62,6 @@ The analysis is descriptive and does not identify causes. It covers only two qua
 
 ## Coding assistance
 
-OpenAI Codex helped update the CSV paths in `Ghana_Youth_Unemployment_Analysis.ipynb` and test the analysis with the two published data files. The check ran all code cells in order and verified the three charts, three tables, and Pearson correlation.
+I used OpenAI Codex to help adjust the file paths in
+`Ghana_Youth_Unemployment_Analysis.ipynb` and check that the notebook
+could run with the two CSV files.
