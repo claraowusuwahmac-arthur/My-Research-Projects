@@ -20,7 +20,9 @@ How did youth unemployment vary across Ghana’s 16 regions between Q2 and Q3 20
 | File | Description |
 |---|---|
 | [`Ghana_Youth_Unemployment_Analysis.ipynb`](Ghana_Youth_Unemployment_Analysis.ipynb) | Data checks, descriptive statistics, rankings, charts and correlation |
+
 | [`Regional Ghana Youth Unemployment Project.pdf`](Regional%20Ghana%20Youth%20Unemployment%20Project.pdf) | Full written report |
+
 
 ## Data
 
@@ -33,7 +35,7 @@ The inputs contain published regional estimates for ages 15–24. Each CSV conta
 
 The national row is excluded from both inputs. For North East's Q3 unemployment rate, this project uses the 24.8% reported in Table 6.7. The Ghana in Numbers page lists 24.6%.
 
-## How to run
+## How it runs
 
 1. Download the repository and extract the ZIP, or clone it. Open a terminal in the repository folder.
 2. Install the packages.
