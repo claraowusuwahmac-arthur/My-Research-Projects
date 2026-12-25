@@ -1,4 +1,4 @@
-# Regional Youth Unemployment in Ghana, Q2–Q3 2025
+# REGIONAL YOUTH UNEMPLOYMENT IN GHANA, Q2–Q3 2025
 
 A descriptive analysis in Python of unemployment among young people aged 15–24 across Ghana’s 16 regions, with a Q3 comparison against NEET rates (not in employment, education or training).
 
